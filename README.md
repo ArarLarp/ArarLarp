@@ -39,11 +39,11 @@
 
 ### ✧ GITHUB STATISTICS
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0D0618&title_color=B58AFF&icon_color=9B6BFF&text_color=DCCBFF" />
+<img src="https://github-readme-stats.vercel.app/api?username=ArarLarp&show_icons=true&hide_border=true&bg_color=0D0618&title_color=B58AFF&icon_color=9B6BFF&text_color=DCCBFF" />
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=0D0618&title_color=B58AFF&text_color=DCCBFF" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArarLarp&layout=compact&hide_border=true&bg_color=0D0618&title_color=B58AFF&text_color=DCCBFF" />
 
 <br/>
 
