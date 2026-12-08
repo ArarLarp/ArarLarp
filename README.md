@@ -1,154 +1,131 @@
 
+<!-- ============================= -->
+<!-- ARARLARP | VOID SYSTEM -->
+<!-- ============================= -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:05030A,30:180B35,65:54239B,100:A56EFF&height=230&section=header&text=ArarLarp&fontSize=70&fontColor=E8D5FF&fontAlignY=38&animation=fadeIn&desc=✦%20DREAM%20%20CREATE%20%20EXPLORE%20✦&descSize=16&descColor=C9A5FF&descAlignY=65"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=280&color=0:05030C,25:160B30,55:542A91,80:9B6BFF,100:160B30&text=ARARLARP&fontSize=76&fontColor=E8DAFF&fontAlignY=42&animation=twinkling&stroke=9B6BFF&strokeWidth=1"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=18&duration=3000&pause=1000&color=B58AFF&center=true&vCenter=true&width=650&lines=Welcome+to+my+universe+%E2%9C%A6;Lost+somewhere+among+the+stars;Creating+my+own+digital+world;Dream.+Create.+Explore."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=16&duration=2500&pause=900&color=B58AFF&center=true&vCenter=true&width=650&height=35&lines=INITIALIZING+VOID+SYSTEM...;CONNECTION+ESTABLISHED;WELCOME+TO+MY+DIGITAL+SPACE;EXPLORING+THE+UNKNOWN."/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/STATUS-EXPLORING-9B6BFF?style=for-the-badge&labelColor=080510"/>
-<img src="https://img.shields.io/badge/MODE-ONLINE-C7A3FF?style=for-the-badge&labelColor=080510"/>
-<img src="https://img.shields.io/badge/UNIVERSE-INFINITE-713BCE?style=for-the-badge&labelColor=080510"/>
-
-<br/><br/>
-
-<img width="85%" src="https://capsule-render.vercel.app/api?type=rect&color=0:180B35,50:713BCE,100:180B35&height=2"/>
-
-### ☾ WELCOME TO MY DIGITAL UNIVERSE ☾
-
-*Somewhere between reality and imagination.*
-
-✦　˚　☾　✧　˚　✦
+<img src="https://img.shields.io/badge/IDENTITY-ARARLARP-171022?style=flat-square&labelColor=090610&color=713BCE"/>
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-171022?style=flat-square&labelColor=090610&color=713BCE"/>
+<img src="https://img.shields.io/badge/LOCATION-DIGITAL%20UNIVERSE-171022?style=flat-square&labelColor=090610&color=713BCE"/>
 
 </div>
 
 <br/>
 
-<!-- ABOUT -->
+---
 
 <div align="center">
 
-## ✧ ABOUT ME ✧
+## 01 / PROFILE
 
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="220"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:713BCE,50:B58AFF,100:713BCE"/>
+
+</div>
+
+```text
+NAME       : ArarLarp
+IDENTITY   : Digital Explorer
+ENVIRONMENT: The Internet
+STATUS     : Exploring
+```
+
+<div align="center">
+
+<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="300"/>
 
 <br/>
 
-**ArarLarp**
-
-`✦` Exploring the digital world
-
-`✦` Learning new things
-
-`✦` Building my own universe
-
-`✦` Enjoying the journey
-
-<br/>
-
-<img width="75%" src="https://capsule-render.vercel.app/api?type=rect&color=0:24134A,50:9B6BFF,100:24134A&height=2"/>
+*Beyond the ordinary. Beyond the limits.*
 
 </div>
 
 <br/>
 
-<!-- SOCIALS -->
+---
 
 <div align="center">
 
-## ⌁ CONNECT WITH ME
+## 02 / CONNECTIONS
 
 <a href="https://github.com/ArarLarp">
-<img src="https://img.shields.io/badge/GITHUB-080510?style=for-the-badge&logo=github&logoColor=C9A5FF"/>
+<img src="https://cdn.simpleicons.org/github/E8DAFF" width="30" height="30" alt="GitHub"/>
 </a>
-&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://t.me/ararner">
-<img src="https://img.shields.io/badge/TELEGRAM-080510?style=for-the-badge&logo=telegram&logoColor=B58AFF"/>
+<img src="https://cdn.simpleicons.org/telegram/9B6BFF" width="30" height="30" alt="Telegram"/>
 </a>
-&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://www.tiktok.com/@usdt_erc">
-<img src="https://img.shields.io/badge/TIKTOK-080510?style=for-the-badge&logo=tiktok&logoColor=FFFFFF"/>
+<img src="https://cdn.simpleicons.org/tiktok/E8DAFF" width="30" height="30" alt="TikTok"/>
 </a>
 
 <br/><br/>
 
-<img width="85%" src="https://capsule-render.vercel.app/api?type=rect&color=0:180B35,50:713BCE,100:180B35&height=2"/>
+<sub>GITHUB &nbsp; / &nbsp; TELEGRAM &nbsp; / &nbsp; TIKTOK</sub>
 
 </div>
 
 <br/>
 
-<!-- TECHNOLOGIES -->
+---
 
 <div align="center">
 
-## ✦ MY TECHNOLOGIES ✦
+## 03 / GITHUB ANALYTICS
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode&theme=dark"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:713BCE,50:B58AFF,100:713BCE"/>
+
+<br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ArarLarp&show_icons=true&hide_border=true&bg_color=080610&title_color=B58AFF&icon_color=9B6BFF&text_color=DCCBFF&ring_color=9B6BFF"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArarLarp&layout=compact&hide_border=true&bg_color=080610&title_color=B58AFF&text_color=DCCBFF"/>
 
 <br/><br/>
 
-*Learning. Experimenting. Creating.*
+<img width="75%" src="https://streak-stats.demolab.com?user=ArarLarp&theme=transparent&hide_border=true&background=080610&ring=9B6BFF&fire=B58AFF&currStreakLabel=B58AFF&sideLabels=DCCBFF&dates=777777"/>
 
 </div>
 
 <br/>
 
-<!-- GITHUB STATS -->
+---
 
 <div align="center">
 
-<img width="85%" src="https://capsule-render.vercel.app/api?type=rect&color=0:180B35,50:713BCE,100:180B35&height=2"/>
+## 04 / ACTIVITY MATRIX
 
-## 𖤐 GITHUB STATISTICS 𖤐
-
-<br/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ArarLarp&show_icons=true&hide_border=true&bg_color=0D0618&title_color=B58AFF&icon_color=9B6BFF&text_color=DCCBFF"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArarLarp&layout=compact&hide_border=true&bg_color=0D0618&title_color=B58AFF&text_color=DCCBFF"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ArarLarp&bg_color=080610&color=DCCBFF&line=9B6BFF&point=FFFFFF&area=true&area_color=24134A&hide_border=true&custom_title=CONTRIBUTION%20TIMELINE" width="100%"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=ArarLarp&theme=transparent&hide_border=true&background=0D0618&ring=B58AFF&fire=9B6BFF&currStreakLabel=B58AFF&sideLabels=DCCBFF&dates=888888"/>
-
-<br/><br/>
-
-<img width="85%" src="https://capsule-render.vercel.app/api?type=rect&color=0:180B35,50:713BCE,100:180B35&height=2"/>
+<img src="https://komarev.com/ghpvc/?username=ArarLarp&style=flat-square&color=713BCE&label=SYSTEM+VISITS"/>
 
 </div>
 
 <br/>
 
-<!-- ACTIVITY -->
+---
 
 <div align="center">
 
-## ✧ CONTRIBUTION UNIVERSE ✧
+## 05 / END OF TRANSMISSION
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ArarLarp&bg_color=0D0618&color=DCCBFF&line=9B6BFF&point=C9A5FF&area=true&area_color=24134A&hide_border=true&custom_title=MY%20DIGITAL%20ACTIVITY"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080510,30:24134A,70:713BCE,100:080510&height=160&section=footer&animation=twinkling"/>
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=ArarLarp&style=for-the-badge&color=713BCE&label=PROFILE+VISITORS"/>
-
-</div>
+<sub>ARARLARP // VOID SYSTEM // 2026</sub>
 
 <br/>
 
-<!-- FOOTER -->
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:05030A,30:24134A,70:713BCE,100:05030A&height=160&section=footer"/>
-
-### ☾ THANKS FOR VISITING ☾
-
-`DREAM`　✦　`CREATE`　✦　`EXPLORE`
-
-<sub>✧ GOOD VIBES ONLY · SEE YOU AMONG THE STARS ✧</sub>
+<sub>END OF TRANSMISSION_</sub>
 
 </div>
